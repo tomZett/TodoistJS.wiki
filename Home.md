@@ -1,3 +1,3 @@
 # Welcome to the TodoistJS wiki!
 
-Sorry! Nothing yet, but plese sty tuned... more to come soon.
+Sorry! Nothing yet, but please stay tuned... more to come soon.
